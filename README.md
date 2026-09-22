@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hello, I'm Robelo06!<br>I'm 19 from Italy.<br><br>I'm a Developer and Founder for @DevSeige-Studios
+Hello, I'm Robelo06!<br>I'm 19 from Italy.<br><br>High School IT Teacher
 
 
 ## 🌐 Socials:
